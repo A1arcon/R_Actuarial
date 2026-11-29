@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,50:1e3c72,100:2a9d8f&height=230&section=header&text=R%20Actuarial&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Evolucionamos%20%E2%86%92%20Actuarial%20Hub&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="R Actuarial"/>
 
 <a href="https://actuarial-hub.github.io"><img src="https://img.shields.io/badge/Entrar_a-Actuarial_Hub-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Entrar a Actuarial Hub"/></a>
-<a href="https://www.youtube.com/@alarcon_gonzalez"><img src="https://img.shields.io/badge/YouTube-@alarcon__gonzalez-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+<a href="https://www.youtube.com/@Actuarial-Hub"><img src="https://img.shields.io/badge/YouTube-@Actuarial--Hub-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 
 <img src="https://img.shields.io/badge/Hecho_con-R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
 <img src="https://img.shields.io/badge/Facultad_de_Ciencias-UNAM-B8860B?style=flat-square" alt="UNAM"/>
@@ -37,11 +37,11 @@ El contenido ahora es más claro, más ordenado y más completo. Y gracias a la 
 
 ## 🎥 Síguenos también en YouTube
 
-En el canal **[@alarcon_gonzalez](https://www.youtube.com/@alarcon_gonzalez)** encontrarás las clases completas de Teoría del Riesgo, Shorts con ideas rápidas y ejemplos en R. Si este material te ha servido, la mejor forma de apoyar el proyecto es **suscribirte, dejar tu like y compartir los videos**. ¡Cada suscripción ayuda a que el contenido llegue a más estudiantes! 🙌
+En el canal **[@Actuarial-Hub](https://www.youtube.com/@Actuarial-Hub)** encontrarás las clases completas de Teoría del Riesgo, Shorts con ideas rápidas y ejemplos en R. Si este material te ha servido, la mejor forma de apoyar el proyecto es **suscribirte, dejar tu like y compartir los videos**. ¡Cada suscripción ayuda a que el contenido llegue a más estudiantes! 🙌
 
 <div align="center">
 
-<a href="https://www.youtube.com/@alarcon_gonzalez?sub_confirmation=1"><img src="https://img.shields.io/badge/SUSCRÍBETE-@alarcon__gonzalez-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="40" alt="Suscríbete en YouTube"/></a>
+<a href="https://www.youtube.com/@Actuarial-Hub?sub_confirmation=1"><img src="https://img.shields.io/badge/SUSCRÍBETE-@Actuarial--Hub-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="40" alt="Suscríbete en YouTube"/></a>
 
 </div>
 
