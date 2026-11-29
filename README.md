@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,50:1e3c72,100:2a9d8f&height=230&section=header&text=R%20Actuarial&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Evolucionamos%20%E2%86%92%20Actuarial%20Hub&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="R Actuarial"/>
 
-<a href="https://a1arcon.github.io"><img src="https://img.shields.io/badge/Entrar_a-Actuarial_Hub-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Entrar a Actuarial Hub"/></a>
+<a href="https://actuarial-hub.github.io"><img src="https://img.shields.io/badge/Entrar_a-Actuarial_Hub-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Entrar a Actuarial Hub"/></a>
 <a href="https://www.youtube.com/@alarcon_gonzalez"><img src="https://img.shields.io/badge/YouTube-@alarcon__gonzalez-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 
 <img src="https://img.shields.io/badge/Hecho_con-R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
@@ -51,7 +51,7 @@ En el canal **[@alarcon_gonzalez](https://www.youtube.com/@alarcon_gonzalez)** e
 
 ### 👉 Date una oportunidad y ve al nuevo Actuarial Hub
 
-<a href="https://a1arcon.github.io"><img src="https://img.shields.io/badge/IR_A_ACTUARIAL_HUB-%E2%86%92-2a9d8f?style=for-the-badge&logo=notion&logoColor=white&labelColor=0b1d3a" height="45" alt="Ir a Actuarial Hub"/></a>
+<a href="https://actuarial-hub.github.io"><img src="https://img.shields.io/badge/IR_A_ACTUARIAL_HUB-%E2%86%92-2a9d8f?style=for-the-badge&logo=notion&logoColor=white&labelColor=0b1d3a" height="45" alt="Ir a Actuarial Hub"/></a>
 
 <br/><br/>
 
