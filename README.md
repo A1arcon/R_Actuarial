@@ -1,19 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1d3a,50:1e3c72,100:2a9d8f&height=230&section=header&text=R%20Actuarial&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Evolucionamos%20%E2%86%92%20Actuarial%20Hub&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="R Actuarial"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e1f3d,60:16305c,100:d4af37&height=230&section=header&text=R%20Actuarial&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Evolucionamos%20%E2%86%92%20Actuarial%20Hub&descSize=22&descAlignY=58&animation=fadeIn" width="100%" alt="R Actuarial"/>
+
+<img src="https://actuarial-hub.github.io/img/gatitas-hub.png" width="260" alt="Las gatitas de Actuarial Hub en acuarela"/>
+
+**por [Edgar Gerardo Alarcón González](https://actuarial-hub.github.io)** · Actuario y Maestro en Estadística (UNAM)
+
 
 <a href="https://actuarial-hub.github.io"><img src="https://img.shields.io/badge/Entrar_a-Actuarial_Hub-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Entrar a Actuarial Hub"/></a>
 <a href="https://www.youtube.com/@Actuarial-Hub"><img src="https://img.shields.io/badge/YouTube-@Actuarial--Hub-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 
-<img src="https://img.shields.io/badge/Hecho_con-R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
-<img src="https://img.shields.io/badge/Facultad_de_Ciencias-UNAM-B8860B?style=flat-square" alt="UNAM"/>
-<img src="https://img.shields.io/badge/Impulsado_por-IA-8A2BE2?style=flat-square&logo=sparkles&logoColor=white" alt="IA"/>
+<img src="https://img.shields.io/badge/Hecho_con-R-16305c?style=flat-square&logo=r&logoColor=white" alt="R"/>
+<img src="https://img.shields.io/badge/Facultad_de_Ciencias-UNAM-d4af37?style=flat-square" alt="UNAM"/>
+<img src="https://img.shields.io/badge/Impulsado_por-IA-0e1f3d?style=flat-square&logo=sparkles&logoColor=white" alt="IA"/>
 
 </div>
 
 ---
 
 ## 🚀 Este repositorio evolucionó
+
+<img align="right" src="https://actuarial-hub.github.io/img/gatitas-riesgo.png" width="150" alt="Gatita de Teoría del Riesgo"/>
 
 Durante años, **R Actuarial** fue el hogar en GitHub de las notas, el código en R y los materiales del curso de **Teoría del Riesgo**. Hoy damos un paso hacia adelante: todo ese contenido se mudó, creció y mejoró en un nuevo espacio, **Actuarial Hub**.
 
@@ -33,9 +40,12 @@ El contenido ahora es más claro, más ordenado y más completo. Y gracias a la 
 |:-:|:--|:--|
 | 📘 | **Teoría del Riesgo (UNAM)** | Notas por tema en LaTeX, código en R, videos de apoyo, bibliografía y notas originales |
 | 🗳️ | **Conteo Rápido 2021 (INE)** | La tesis de maestría, capítulo por capítulo |
+| 🤖 | **IA Aplicada** | Curso práctico de inteligencia artificial en 9 temas |
 | 🎯 | **Exámenes SoA** | Material pensado para preparar P, FM, IFM y STAM |
 
 ## 🎥 Síguenos también en YouTube
+
+<img align="right" src="https://actuarial-hub.github.io/img/gatitas-g02.png" width="140" alt="Gatita del canal de YouTube"/>
 
 En el canal **[@Actuarial-Hub](https://www.youtube.com/@Actuarial-Hub)** encontrarás las clases completas de Teoría del Riesgo, Shorts con ideas rápidas y ejemplos en R. Si este material te ha servido, la mejor forma de apoyar el proyecto es **suscribirte, dejar tu like y compartir los videos**. ¡Cada suscripción ayuda a que el contenido llegue a más estudiantes! 🙌
 
@@ -51,7 +61,7 @@ En el canal **[@Actuarial-Hub](https://www.youtube.com/@Actuarial-Hub)** encontr
 
 ### 👉 Date una oportunidad y ve al nuevo Actuarial Hub
 
-<a href="https://actuarial-hub.github.io"><img src="https://img.shields.io/badge/IR_A_ACTUARIAL_HUB-%E2%86%92-2a9d8f?style=for-the-badge&logo=notion&logoColor=white&labelColor=0b1d3a" height="45" alt="Ir a Actuarial Hub"/></a>
+<a href="https://actuarial-hub.github.io"><img src="https://img.shields.io/badge/IR_A_ACTUARIAL_HUB-%E2%86%92-d4af37?style=for-the-badge&logo=notion&logoColor=0e1f3d&labelColor=0e1f3d" height="45" alt="Ir a Actuarial Hub"/></a>
 
 <br/><br/>
 
@@ -59,6 +69,8 @@ En el canal **[@Actuarial-Hub](https://www.youtube.com/@Actuarial-Hub)** encontr
 >
 > — **Salvador Zamora**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2a9d8f,50:1e3c72,100:0b1d3a&height=120&section=footer" width="100%" alt=""/>
+🐾 *Las gatitas en acuarela son las mascotas de Actuarial Hub.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,40:16305c,100:0e1f3d&height=120&section=footer" width="100%" alt=""/>
 
 </div>
